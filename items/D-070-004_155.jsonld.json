@@ -25,7 +25,7 @@
     "@id": "@base:/media/images/D-70-004_155_0001_recto.tif"
   },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:dateCreated": {
+  "schema:datePublished": {
     "@value": "1965",
     "@type": "http://www.w3.org/2001/XMLSchema#gYear"
   },

@@ -18,15 +18,16 @@
     "ark:/87293/d30p0x24b",
     "D-070"
   ],
-  "schema:description": "A selection of photographs and photograph albums from the papers of journalist Ruth Finney. The photographs document Finney’s family and childhood in Downieville, California, as well as her travels and journalism career.",
+  "schema:description": "Ruth Finney (1898-1979) grew up in Downieville and Sacramento, California and attended San Jose Normal School where she received a teaching certificate in 1918. After substitute teaching in Sacramento for three months, she resigned to join the staff of the Sacramento Star as a reporter.\n\n In 1922, Finney received statewide recognition for her reporting of the Argonaut Mine disaster in Jackson, California. She was transferred to the San Francisco Daily News and there received national attention for her coverage of President Warren G. Harding’s death at the Palace Hotel in San Francisco. As a result, she became the Washington, D.C. correspondent for the four California Scripps-Howard newspapers. During her first years in Washington, Ruth Finney covered the Teapot Dome Oil scandal, monitored the passage of the Boulder Canyon Project Act (which authorized the construction of Hoover Dam and the allocation of its resources), and investigated the corruption in the electric and gas utilities industry, for which she received a nomination for the Pulitzer Prize in 1931.\n\n These photographs document Finney’s family and childhood in Downieville, California, as well as her travels and journalism career.\n\n The collection finding aid is available on the [Online Archive of California](https://oac.cdlib.org/findaid/ark:/13030/tf3g50053n)",
   "ucdlib:hasLabel": {
     "@id": "@base:/labels"
   },
   "schema:creator": "Finney, Ruth",
   "schema:publisher": "UC Davis Library, Archives and Special Collections",
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:isBasedOn": {
-    "@id": "https://oac.cdlib.org/findaid/ark:/13030/tf3g50053n"
+  "schema:datePublished": {
+    "@type": "http://www.w3.org/2001/XMLSchema#date",
+    "@value": "2026-12-18"
   },
   "schema:about": [
     {

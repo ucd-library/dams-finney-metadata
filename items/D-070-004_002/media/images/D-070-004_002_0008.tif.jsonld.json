@@ -16,5 +16,6 @@
   ],
   "schema:position": "008",
   "ebucore:filename": "D-070-004_002_0008.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Small clapboard house behind a fence, with a person standing at the right."
 }

@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Portrait 18",
+  "schema:name": "Mary L. Finney",
   "schema:identifier": [
     "ark:/87293/d34j0b78b",
     "D-070, Box:4, Folder:134"
@@ -25,7 +25,7 @@
     "@id": "@base:/media/images/D-70-004_134_0001_recto.tif"
   },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:dateCreated": "ca 1928",
+  "schema:datePublished": "1928~",
   "schema:keywords": [
     "Finney, Mary L"
   ],

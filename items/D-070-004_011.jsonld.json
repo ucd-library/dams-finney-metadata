@@ -24,7 +24,7 @@
   "schema:image": {
     "@id": "@base:/media/images/D-070-004_011_0001_recto.tif"
   },
-  "schema:dateCreated": "n.d.",
+  "schema:datePublished": "undated",
   "schema:description": "Journey From the Star.",
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:license": {

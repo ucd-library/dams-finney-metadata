@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Downieville scenes 09",
+  "schema:name": "Downieville scenes: Downieville School",
   "schema:identifier": [
     "ark:/87293/d3vd6pg3m",
     "D-070, Box:4, Folder:82"
@@ -25,7 +25,10 @@
     "@id": "@base:/media/images/D-70-004_082_0001_recto.tif"
   },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:dateCreated": "1903-1941",
+  "schema:datePublished": {
+    "@value": "1913",
+    "@type": "http://www.w3.org/2001/XMLSchema#gYear"
+  },
   "schema:keywords": [
     "Downieville, California",
     "Autobiography -- Childhood Years"

@@ -23,5 +23,8 @@
   },
   "ldp:membershipResource": {
     "@id": ""
+  },
+  "schema:encodesCreativeWork": {
+    "@id": "@base:../D-070-004_001.pdf"
   }
 }

@@ -16,5 +16,6 @@
   ],
   "schema:position": "104",
   "ebucore:filename": "D-070-004_001_0104.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Close view of a cracked surface with part of a car visible below."
 }

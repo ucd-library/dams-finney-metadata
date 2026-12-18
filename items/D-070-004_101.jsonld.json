@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Downieville scenes 28",
+  "schema:name": "Downieville scenes: Same stage seen before at different point of stage road.",
   "schema:identifier": [
     "ark:/87293/d3d50g795",
     "D-070, Box:4, Folder:101"
@@ -25,7 +25,7 @@
     "@id": "@base:/media/images/D-70-004_101_0001_recto.tif"
   },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:dateCreated": "1903-1941",
+  "schema:datePublished": "1903/1941",
   "schema:keywords": [
     "Downieville, California",
     "Autobiography -- Childhood Years"

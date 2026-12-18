@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "R. F. 1916 H. S. grad.",
+  "schema:name": "Ruth Finney, 1916 High School grad.",
   "schema:identifier": [
     "ark:/87293/d3416t946",
     "D-070, Box:4, Folder:49"
@@ -24,7 +24,7 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_049_0001_recto.tif"
   },
-  "schema:dateCreated": {
+  "schema:datePublished": {
     "@value": "1916",
     "@type": "http://www.w3.org/2001/XMLSchema#gYear"
   },

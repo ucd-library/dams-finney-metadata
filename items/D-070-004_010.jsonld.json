@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Main Street 02",
+  "schema:name": "Downieville scenes: Main Street",
   "schema:identifier": [
     "ark:/87293/d3542jk5s",
     "D-070, Box:4, Folder:10"
@@ -24,7 +24,7 @@
   "schema:image": {
     "@id": "@base:/media/images/D-070-004_010_0001_recto.tif"
   },
-  "schema:dateCreated": "ca 1900.",
+  "schema:datePublished": "1900~",
   "schema:description": "Journey From the Star.",
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:license": {

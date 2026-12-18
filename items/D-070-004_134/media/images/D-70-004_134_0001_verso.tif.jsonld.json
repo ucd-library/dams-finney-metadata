@@ -16,5 +16,6 @@
   ],
   "schema:position": "002",
   "ebucore:filename": "D-70-004_134_0001_verso.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Plain pale photograph back with a small archival notation near the lower edge."
 }

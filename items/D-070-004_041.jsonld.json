@@ -24,7 +24,10 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_041_0001_recto.tif"
   },
-  "schema:dateCreated": "October 18, 1950.",
+  "schema:datePublished": {
+    "@value": "1950-10-18",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+  },
   "schema:description": "Includes accompanying letter.",
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:license": {

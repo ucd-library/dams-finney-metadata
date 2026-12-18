@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Portrait 07",
+  "schema:name": "Portrait, image 5",
   "schema:identifier": [
     "ark:/87293/d3gb1xt4g",
     "D-070, Box:4, Folder:54"
@@ -24,7 +24,7 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_054_0001_recto.tif"
   },
-  "schema:dateCreated": "ca 1932-1934.",
+  "schema:datePublished": "1932~/1934~",
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:license": {
     "@id": "http://rightsstatements.org/vocab/InC/1.0/"

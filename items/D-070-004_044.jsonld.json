@@ -24,7 +24,7 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_044_0001_recto.tif"
   },
-  "schema:dateCreated": {
+  "schema:datePublished": {
     "@value": "1900",
     "@type": "http://www.w3.org/2001/XMLSchema#gYear"
   },

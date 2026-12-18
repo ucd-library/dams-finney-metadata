@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Portrait 01",
+  "schema:name": "Goodwin Knight",
   "schema:identifier": [
     "ark:/87293/d38s4k088",
     "D-070, Box:4, Folder:40"
@@ -24,7 +24,7 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_040_0001_recto.tif"
   },
-  "schema:dateCreated": {
+  "schema:datePublished": {
     "@value": "1956",
     "@type": "http://www.w3.org/2001/XMLSchema#gYear"
   },

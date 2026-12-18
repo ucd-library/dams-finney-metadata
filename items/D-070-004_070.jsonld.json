@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Portrait 14",
+  "schema:name": "Governor Hiram Johnson",
   "schema:identifier": [
     "ark:/87293/d3db7w17v",
     "D-070, Box:4, Folder:70"
@@ -24,7 +24,7 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_070_0001_recto.tif"
   },
-  "schema:dateCreated": "ca 1914.",
+  "schema:datePublished": "1914~",
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:license": {
     "@id": "http://rightsstatements.org/vocab/InC/1.0/"

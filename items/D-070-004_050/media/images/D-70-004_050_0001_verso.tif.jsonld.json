@@ -16,5 +16,6 @@
   ],
   "schema:position": "002",
   "ebucore:filename": "D-70-004_050_0001_verso.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Back of a portrait mount with an ornate studio imprint, a crease, and a missing corner."
 }

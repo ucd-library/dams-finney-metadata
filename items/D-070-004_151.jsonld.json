@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Portrait 27",
+  "schema:name": "Ruth Finney",
   "schema:identifier": [
     "ark:/87293/d3xw48685",
     "D-070, Box:4, Folder:151"
@@ -25,7 +25,7 @@
     "@id": "@base:/media/images/D-70-004_151_0001_recto.tif"
   },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:dateCreated": "1912-1961",
+  "schema:datePublished": "1912/1961",
   "schema:keywords": [
     "Finney, Ruth"
   ],

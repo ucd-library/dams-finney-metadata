@@ -16,5 +16,6 @@
   ],
   "schema:position": "001",
   "ebucore:filename": "D-70-004_103_0001_recto.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Overhead photograph of a winding river through Downieville and its surrounding mountains."
 }

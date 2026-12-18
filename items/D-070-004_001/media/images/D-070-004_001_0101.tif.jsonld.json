@@ -16,5 +16,6 @@
   ],
   "schema:position": "101",
   "ebucore:filename": "D-070-004_001_0101.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Photograph reverse with torn mounting remnants and a faint number."
 }

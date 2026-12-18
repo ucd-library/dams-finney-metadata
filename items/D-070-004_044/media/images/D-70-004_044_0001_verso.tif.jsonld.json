@@ -16,5 +16,6 @@
   ],
   "schema:position": "002",
   "ebucore:filename": "D-70-004_044_0001_verso.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Photograph back with handwritten family names and a note locating the scene in Chicago about 1900."
 }

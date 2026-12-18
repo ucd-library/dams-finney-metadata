@@ -16,5 +16,6 @@
   ],
   "schema:position": "001",
   "ebucore:filename": "D-70-004_159_0001_recto.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Head-and-shoulders portrait of a man in military uniform in three-quarter profile."
 }

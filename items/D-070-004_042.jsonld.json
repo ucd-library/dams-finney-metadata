@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Play cast.",
+  "schema:name": "Cast of the class play Emperor What For Whi.",
   "schema:identifier": [
     "ark:/87293/d31834d15",
     "D-070, Box:4, Folder:42"
@@ -24,8 +24,7 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_042_0001_recto.tif"
   },
-  "schema:dateCreated": "ca 1916.",
-  "schema:description": "Class play Emperor What For Whi.",
+  "schema:datePublished": "1916~",
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:license": {
     "@id": "http://rightsstatements.org/vocab/InC/1.0/"

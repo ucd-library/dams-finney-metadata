@@ -24,7 +24,10 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_043_0001_recto.tif"
   },
-  "schema:dateCreated": "March 1934.",
+  "schema:datePublished": {
+    "@value": "1934-03",
+    "@type": "http://www.w3.org/2001/XMLSchema#gYearMonth"
+  },
   "schema:description": "1525 28th Street, N. W., Washington, D. C.",
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:license": {

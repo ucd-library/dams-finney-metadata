@@ -16,5 +16,6 @@
   ],
   "schema:position": "094",
   "ebucore:filename": "D-070-004_002_0094.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "An overhead view of a town by a river and a street-level view of its wooden storefronts."
 }

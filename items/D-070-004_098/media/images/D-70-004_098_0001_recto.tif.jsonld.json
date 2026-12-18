@@ -16,5 +16,6 @@
   ],
   "schema:position": "001",
   "ebucore:filename": "D-70-004_098_0001_recto.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "A small building at the Gold Bluff Mine entrance on a narrow ledge above a ravine."
 }

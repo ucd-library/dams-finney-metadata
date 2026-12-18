@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Downieville scenes 07",
+  "schema:name": "Downieville scenes: Old Gallows",
   "schema:identifier": [
     "ark:/87293/d33t9dh8m",
     "D-070, Box:4, Folder:80"
@@ -25,7 +25,7 @@
     "@id": "@base:/media/images/D-70-004_080_0001_recto.tif"
   },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:dateCreated": "1903-1941",
+  "schema:datePublished": "1903/1941",
   "schema:keywords": [
     "Downieville, California",
     "Autobiography -- Childhood Years"

@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Downieville scenes 21",
+  "schema:name": "Downieville scenes: Loading pack mules for a trip. You will notice one mule is still blindfolded showing they have not finished loading him. They blind fold them so they will not jump while they are loading them.",
   "schema:identifier": [
     "ark:/87293/d39c6sb7p",
     "D-070, Box:4, Folder:94"
@@ -25,7 +25,7 @@
     "@id": "@base:/media/images/D-70-004_094_0001_recto.tif"
   },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:dateCreated": "1903-1941",
+  "schema:datePublished": "1903/1941",
   "schema:keywords": [
     "Downieville, California",
     "Autobiography -- Childhood Years"

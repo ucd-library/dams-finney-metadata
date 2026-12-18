@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Family 02",
+  "schema:name": "Family, image 1",
   "schema:identifier": [
     "ark:/87293/d3930p58n",
     "D-070, Box:4, Folder:156"
@@ -25,7 +25,7 @@
     "@id": "@base:/media/images/D-70-004_156_0001_recto.tif"
   },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:dateCreated": "ca 1894-1961",
+  "schema:datePublished": "1894~/1961~",
   "schema:keywords": [
     "Family History"
   ],

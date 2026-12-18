@@ -11,20 +11,21 @@
   "@id": "",
   "@type": [
     "schema:CreativeWork",
-    "schema:ImageObject"
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
   ],
-  "schema:name": "Photograph album, Box 4, Folder 2",
+  "schema:name": "Photograph album",
   "schema:identifier": [
     "ark:/87293/d3639kg6z",
     "D-070, Box:4, Folder:2"
   ],
   "schema:associatedMedia": {
-    "@id": "@base:/media/images"
+    "@id": "@base:/media/D-070-004_002.pdf"
   },
   "schema:image": {
     "@id": "@base:/media/images/D-070-004_002_0001.tif"
   },
-  "schema:dateCreated": "1897-1929.",
+  "schema:datePublished": "1897/1929",
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:keywords": [
     "Downieville, California",

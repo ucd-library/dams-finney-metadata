@@ -16,5 +16,6 @@
   ],
   "schema:position": "002",
   "ebucore:filename": "D-070-004_018_0001_verso.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Photograph back with a rectangular typed note attached upside down near one edge."
 }

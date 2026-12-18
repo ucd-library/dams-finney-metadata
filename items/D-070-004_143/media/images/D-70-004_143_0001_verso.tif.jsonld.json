@@ -16,5 +16,6 @@
   ],
   "schema:position": "002",
   "ebucore:filename": "D-70-004_143_0001_verso.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Photograph back filled with a numbered handwritten description of the house and a stamped number near the lower edge."
 }

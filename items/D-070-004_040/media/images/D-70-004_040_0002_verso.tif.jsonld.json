@@ -16,5 +16,6 @@
   ],
   "schema:position": "004",
   "ebucore:filename": "D-70-004_040_0002_verso.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Reverse of a letter with faint text showing through."
 }

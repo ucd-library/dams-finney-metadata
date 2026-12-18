@@ -24,7 +24,10 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_061_0001_recto.tif"
   },
-  "schema:dateCreated": "October 7, 1937.",
+  "schema:datePublished": {
+    "@value": "1937-10-07",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+  },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:license": {
     "@id": "http://rightsstatements.org/vocab/InC/1.0/"

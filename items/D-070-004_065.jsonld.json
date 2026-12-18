@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Portrait 10",
+  "schema:name": "Portrait, image 8",
   "schema:identifier": [
     "ark:/87293/d3222rh3s",
     "D-070, Box:4, Folder:65"
@@ -24,7 +24,7 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_065_0001_recto.tif"
   },
-  "schema:dateCreated": "n.d.",
+  "schema:datePublished": "undated",
   "schema:description": "Autographed.",
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:license": {

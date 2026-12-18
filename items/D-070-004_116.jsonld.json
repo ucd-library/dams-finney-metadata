@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Mexican scenes 14",
+  "schema:name": "Scenes from Mexico: left, Senorita Francisca, 22 year old teacher of the little rural school at \"El Moral,\" teaches 50 children during the day and at 30 adults at night. Book learning as well as agriculture, social services. Graduate of 2 year rural normal school. Left, Senora Moises Saenz, mrs of the Undersecretary of Education",
   "schema:identifier": [
     "ark:/87293/d3g15tn6c",
     "D-070, Box:4, Folder:116"
@@ -25,7 +25,7 @@
     "@id": "@base:/media/images/D-70-004_116_0001_recto.tif"
   },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:dateCreated": "July 6, 1929 - July 28, 1929",
+  "schema:datePublished": "1929-07-06/1929-07-28",
   "schema:keywords": [
     "Autobiography - Mexico Vacation"
   ],

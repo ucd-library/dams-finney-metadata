@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Portrait 12",
+  "schema:name": "Letter to Finney from Supreme Court justice Louis Brandeis.",
   "schema:identifier": [
     "ark:/87293/d3sj1b27w",
     "D-070, Box:4, Folder:67"
@@ -24,8 +24,10 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_067_0001_recto.tif"
   },
-  "schema:dateCreated": "June 9, 1929.",
-  "schema:description": "Letter to Finney from Supreme Court justice Brandeis.",
+  "schema:datePublished": {
+    "@value": "1929-06-09",
+    "@type": "http://www.w3.org/2001/XMLSchema#date"
+  },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:license": {
     "@id": "http://rightsstatements.org/vocab/InC/1.0/"

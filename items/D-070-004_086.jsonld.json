@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Downieville scenes 13",
+  "schema:name": "Downieville scenes, image 8",
   "schema:identifier": [
     "ark:/87293/d3bc3t76f",
     "D-070, Box:4, Folder:86"
@@ -25,7 +25,7 @@
     "@id": "@base:/media/images/D-70-004_086_0001_recto.tif"
   },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:dateCreated": "1903-1941",
+  "schema:datePublished": "1903/1941",
   "schema:keywords": [
     "Downieville, California",
     "Autobiography -- Childhood Years"

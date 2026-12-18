@@ -16,5 +16,6 @@
   ],
   "schema:position": "001",
   "ebucore:filename": "D-070-004_023_0001_recto.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Mounted overhead view of a river winding through a mountain town, with a handwritten note."
 }

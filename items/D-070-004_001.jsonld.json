@@ -11,7 +11,8 @@
   "@id": "",
   "@type": [
     "schema:CreativeWork",
-    "schema:ImageObject"
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
   ],
   "schema:name": "Kodaks.",
   "schema:identifier": [
@@ -19,12 +20,12 @@
     "D-070, Box:4, Folder:1"
   ],
   "schema:associatedMedia": {
-    "@id": "@base:/media/images"
+    "@id": "@base:/media/D-070-004_001.pdf"
   },
   "schema:image": {
     "@id": "@base:/media/images/D-070-004_001_0001.tif"
   },
-  "schema:dateCreated": "1898-1941.",
+  "schema:datePublished": "1898/1941",
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
   "schema:keywords": [
     "Finney, Ruth",

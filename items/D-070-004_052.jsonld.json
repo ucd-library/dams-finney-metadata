@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Portrait 06",
+  "schema:name": "Portrait, image 4",
   "schema:identifier": [
     "ark:/87293/d3qr4p207",
     "D-070, Box:4, Folder:52"
@@ -24,7 +24,7 @@
   "schema:image": {
     "@id": "@base:/media/images/D-70-004_052_0001_recto.tif"
   },
-  "schema:dateCreated": {
+  "schema:datePublished": {
     "@value": "1914",
     "@type": "http://www.w3.org/2001/XMLSchema#gYear"
   },

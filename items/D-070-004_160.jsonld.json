@@ -13,7 +13,7 @@
     "schema:CreativeWork",
     "schema:ImageObject"
   ],
-  "schema:name": "Family 06",
+  "schema:name": "Family, image 5",
   "schema:identifier": [
     "ark:/87293/d3s46hh5k",
     "D-070, Box:4, Folder:160"
@@ -25,7 +25,7 @@
     "@id": "@base:/media/images/D-70-004_160_0001_recto.tif"
   },
   "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
-  "schema:dateCreated": "ca 1894-1961",
+  "schema:datePublished": "1894~/1961~",
   "schema:keywords": [
     "Family History"
   ],

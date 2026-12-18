@@ -16,5 +16,6 @@
   ],
   "schema:position": "001",
   "ebucore:filename": "D-70-004_105_0001_recto.tif",
-  "ebucore:hasMimeType": "image/tiff"
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:alternativeHeadline": "Stone buildings and a domed structure seen across a courtyard with a large tree."
 }
